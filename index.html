@@ -64,11 +64,12 @@
   <section id="boutique" class="max-w-7xl mx-auto px-4 md:px-8 py-14">
     <div class="grid grid-cols-2 md:grid-cols-4 gap-5 md:gap-6">
 
-      <!-- 1. Glow Pink -->
-      <div class="flex flex-col justify-between border border-gray-100 bg-white">
+     <!-- 1. Glow Pink (Sold out) -->
+      <div class="flex flex-col justify-between border border-gray-100 bg-white opacity-80">
         <div>
           <div class="relative aspect-square bg-[#f7f7f7] overflow-hidden">
-            <img id="img-glow" src="GLOW PINK.png" alt="Glow Pink" class="w-full h-full object-cover" />
+            <img id="img-glow" src="GLOW PINK.png" alt="Glow Pink" class="w-full h-full object-cover grayscale-[30%]" />
+            <span class="absolute top-2.5 left-2.5 bg-black text-white text-[10px] font-semibold uppercase tracking-wider px-2.5 py-0.5">Sold out</span>
           </div>
           <div class="p-3">
             <h3 class="text-xs font-medium text-gray-900 mb-1">Glow Pink</h3>
@@ -78,8 +79,8 @@
           </div>
         </div>
         <div class="px-3 pb-3">
-          <button onclick="addToCart('Glow Pink', 7000, document.getElementById('img-glow').src)" class="w-full border border-gray-900 text-gray-900 hover:bg-black hover:text-white text-[11px] font-medium py-2 transition">
-            Ajouter
+          <button disabled class="w-full border border-gray-300 bg-gray-100 text-gray-400 text-[11px] font-medium py-2 cursor-not-allowed">
+            Sold out
           </button>
         </div>
       </div>
